@@ -28,7 +28,7 @@ Worksheets:
 
  [Quarter 1 Week 3 Square Game Worksheet](/assets/pdfs/Square Game Worksheet.pdf)
 
-[Quarter 1 Week 4 Clock Game Worksheet Square Game Worksheet](/assets/pdfs/Clock Game Worksheet.pdf)
+[Quarter 1 Week 4 Clock Game Worksheet](/assets/pdfs/Clock Game Worksheet.pdf)
 
  [Quarter 1 Week 5 Algorithm and numbers worksheet](/assets/pdfs/Q1Worksheet Algorithm Numbers.pdf)
 
